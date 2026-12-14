@@ -12,13 +12,29 @@ I'm a Computer Science student at Washington State University who enjoys turning
 ## Featured work
 
 ### [Coug Connect](https://github.com/takoosh808/Coug_Alumni_Project)
+
 A full-stack WSU alumni directory built with Next.js, React, TypeScript, and PostgreSQL.
 
 - Designed searchable, filterable alumni profiles and role-based account management
 - Built secure authentication, CSV validation/imports, privacy controls, and normalized data models
 - Added Docker deployment, testing workflows, architecture documentation, and audit-friendly data boundaries
 
+### [chudillion](https://github.com/takoosh808/chudillion)
+
+An actively developed software project that expands my experience across application design and implementation.
+
+- Demonstrates hands-on learning across a new codebase and evolving requirements
+- Reinforces practical software development, iteration, and project ownership
+
+### [EECS Database](https://github.com/takoosh808/EECS_database)
+
+A software and data-focused project for working with the information needs of an academic community.
+
+- Extends my database and information-management experience beyond a classroom exercise
+- Applies repository-driven development to structured data, application workflows, and documentation
+
 ### [Meetup / Pulse](https://github.com/takoosh808/meetup)
+
 A product concept for real-time, privacy-conscious local event coordination.
 
 - Defined an MVP around live maps, geofenced check-ins, hosting workflows, notifications, and session lifecycles
@@ -26,6 +42,7 @@ A product concept for real-time, privacy-conscious local event coordination.
 - Documented target users, product hypotheses, scope tradeoffs, UX flows, and technical requirements
 
 ### [EchoNote](https://github.com/takoosh808/EchoNote)
+
 A privacy-first AI journaling application for text and voice entries.
 
 - Integrated a React and TypeScript frontend with FastAPI and PostgreSQL
@@ -33,6 +50,7 @@ A privacy-first AI journaling application for text and voice entries.
 - Produced sprint planning, architecture, threat-model, and technical documentation
 
 ### [git-ai](https://github.com/takoosh808/git-ai)
+
 A Python developer tool for natural-language commit history queries and intelligent merge-conflict assistance.
 
 - Explores a Git-like workflow for making repository history easier to understand
